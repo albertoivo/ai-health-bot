@@ -28,7 +28,7 @@ The AI HealthBot is a prototype designed to provide personalized, on-demand heal
 ## Setup Instructions
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
+   git clone git@github.com:albertoivo/ai-health-bot.git
    ```
 2. Navigate to the project directory:
    ```bash
